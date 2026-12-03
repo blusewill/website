@@ -19,7 +19,7 @@ tags:
   - 價格
   - 飯店
 categories:
-  - 獸展房價比較
+  - 獸展房價配表
 hiddenFromHomePage: false
 hiddenFromSearch: false
 hiddenFromRss: false
