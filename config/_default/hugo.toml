@@ -1,8 +1,11 @@
 title = "blusewill's Website"
 baseURL = "https://blusewill.top"
-theme = ["FixIt", "cmpt-translate"]
-defaultContentLanguage = "en"
-defaultContentLanguageInSubdir = false
+theme = [
+    "FixIt",
+    "cmpt-translate"
+]
+defaultContentLanguage = "zh-tw"
+defaultContentLanguageInSubdir = true
 timeZone = "Asia/Taipei"
 copyright = "Copyrighted by blusewill Studio 2026"
 enableRobotsTXT = true
@@ -14,14 +17,14 @@ capitalizeListTitles = false
 ignoreLogs = []
 
 [languages.en]
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 contentDir = "content/en"
 weight = 1
 
 [languages.zh-tw]
-languageCode = "zh-TW"
-languageName = "繁體中文"
+locale = "zh-TW"
+label = "繁體中文"
 title = "小品大大的網站"
 contentDir = "content/zh-tw"
 weight = 2
@@ -666,8 +669,23 @@ separator = "/"
 capitalize = true
 
 [params.navigation]
-in_section = false
 reverse = false
+
+[params.custom_partials]
+assets = ["inject/cmpt-translate.html"]
+menu_desktop = ["inject/translate-menu-desktop.html"]
+menu_mobile = ["inject/translate-menu-mobile.html"]
+
+[params.auto_translate]
+enable = true
+service = "client.edge"
+languages = []
+ignore_id = []
+ignore_class = []
+ignore_tag = []
+detect_local_language = false
+cdn = ""
+enterprise = false
 
 [params.footer]
 enable = true
