@@ -162,7 +162,7 @@ repost:
 
 然後就被轉發了，害羞...
 
-<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fsasano.arutoki%2Fposts%2Fpfbid0cftL9qNPTAJmCJMVp1aqmWEjeQc9BVL2XoRNVoyXMDgqmSTdAfPkmWA8pXH3qAFJl&show_text=true&width=500" width="500" height="652" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+![轉發貼文](/zh-tw/img/human-interaction/librewolf_PYuYSKTih3.webp)
 
 所以你也可以說獸展把我跟其他的人際距離拉近了吧？
 
