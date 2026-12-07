@@ -7,7 +7,7 @@ author:
   name: blusewill
   link: https://buymeacoffee.com/blusewill
   email: blusewillstudio@pm.me
-  avatar:
+  avatar: /zh-tw/img/pfp.webp
 description:
 keywords:
 license:

@@ -9,7 +9,7 @@ author:
   name: blusewill
   link: https://blusewill.us.to/
   email: blusewillstudio@protonmail.com
-  avatar:
+  avatar: /zh-tw/img/pfp.webp
 description: 小品的瑟瑟 AI 筆記簿
 keywords:
 comment: true

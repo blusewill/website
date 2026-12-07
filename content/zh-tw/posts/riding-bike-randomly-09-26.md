@@ -9,7 +9,7 @@ author:
   name: blusewill
   link: https://blusewill.top/
   email: blusewillstudio@protonmail.com
-  avatar:
+  avatar: /zh-tw/img/pfp.webp
 description:
 keywords:
 comment: true
