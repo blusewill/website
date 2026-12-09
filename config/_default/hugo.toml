@@ -134,6 +134,16 @@ class = ""
 draft = "false"
 icon = "fa-solid fa-address-card"
 
+[[languages.zh-tw.menus.main]]
+identifier = "random_fursuit"
+name = "可愛的地方"
+url = "https://fursuit.tw/"
+weight = 7
+[languages.zh-tw.menus.main.params]
+class = ""
+draft = "false"
+icon = "fa-solid fa-paw"
+
 [languages.zh-tw.params.home]
 
 [languages.zh-tw.params.home.profile]
